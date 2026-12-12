@@ -1,0 +1,43 @@
+{
+ "hero": "30532241",
+ "dishes": {
+  "pulse-smash": "3915906",
+  "forge-double": "18713429",
+  "sentinel-classic": "12325099",
+  "wildcard-crunch": "16605109",
+  "night-shift": "19259147",
+  "nova-pepperoni": "35123977",
+  "forge-fire": "36430040",
+  "orbit-white": "35819049",
+  "garden-protocol": "1552635",
+  "sentinel-platter": "29358864",
+  "orbit-ribs": "28376171",
+  "architect-risotto": "6659610",
+  "wildcard-wings": "27562875",
+  "pulse-fries": "30500755",
+  "onion-rings": "5553391",
+  "coleslaw-cup": "7362673",
+  "garlic-bread": "10067617",
+  "molten-core": "3740197",
+  "hero-cheesecake": "33213152",
+  "midnight-brownie": "25639472",
+  "turkish-core": "36064684",
+  "double-espresso": "36946353",
+  "spanish-latte": "20220698",
+  "v60": "29619150",
+  "pulse-shake": "26346626",
+  "orbit-shake": "5946722",
+  "forge-shake": "9730380",
+  "secret-sauce": "15007048",
+  "zero-hour": "18997241",
+  "heroes-cut": "36985214"
+ },
+ "gallery": {
+  "g-interior": "15626998",
+  "g-room": "20104485",
+  "g-barista": "31872066",
+  "g-kitchen": "36430089",
+  "g-coffee": "8395435",
+  "g-table": "15750725"
+ }
+}

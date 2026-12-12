@@ -24,7 +24,7 @@ const ContactPage = lazy(() => import('@/pages/ContactPage').then((m) => ({ defa
 export default function App() {
   return (
     <LangProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '')}>
         <SmoothScroll />
         <ScrollManager />
         <AccentSync />
